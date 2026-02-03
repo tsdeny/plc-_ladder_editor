@@ -1,0 +1,141 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         ICON OLUŞTURMA REHBERİ                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+icons/ klasörüne aşağıdaki boyutlarda PNG dosyalar eklemeniz gerekiyor:
+
+GEREKLI BOYUTLAR:
+├── icon-72.png    (72x72)
+├── icon-96.png    (96x96)
+├── icon-128.png   (128x128)
+├── icon-144.png   (144x144)
+├── icon-152.png   (152x152)
+├── icon-192.png   (192x192)  ← En önemli
+├── icon-384.png   (384x384)
+└── icon-512.png   (512x512)  ← En önemli
+
+═══════════════════════════════════════════════════════════════════════════════
+
+KOLAY YOL 1: Online Generator (TAVSİYE)
+───────────────────────────────────────────────────────────────────────────────
+
+1. https://realfavicongenerator.net/ adresine git
+2. 1024x1024 PNG dosyasını yükle
+3. "Generate" bas
+4. ZIP indir
+5. PNG dosyalarını icons/ klasörüne kopyala
+
+═══════════════════════════════════════════════════════════════════════════════
+
+KOLAY YOL 2: Canva (Bedava)
+───────────────────────────────────────────────────────────────────────────────
+
+1. canva.com → "Create a design" → "Custom size" → 1024x1024
+2. Tasarım yap:
+   - Arka plan: Mavi gradient (#1976d2 → #1565c0)
+   - Metin: "PLC" (beyaz, bold)
+   - veya Ladder sembolü
+3. Download PNG
+4. https://realfavicongenerator.net/ ile boyutlandır
+
+═══════════════════════════════════════════════════════════════════════════════
+
+KOLAY YOL 3: Logo Maker Apps
+───────────────────────────────────────────────────────────────────────────────
+
+iOS/Android App:
+- "Logo Maker Plus"
+- "Canva"
+- "Adobe Express"
+
+Şablon kullan, export et, boyutlandır.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+MANUEL YOL: ImageMagick (Teknik)
+───────────────────────────────────────────────────────────────────────────────
+
+E�er tek bir 1024x1024 icon'un varsa:
+
+```bash
+# macOS:
+brew install imagemagick
+
+# Linux:
+sudo apt-get install imagemagick
+
+# Dönüştür:
+cd icons/
+convert ../icon-1024.png -resize 72x72 icon-72.png
+convert ../icon-1024.png -resize 96x96 icon-96.png
+convert ../icon-1024.png -resize 128x128 icon-128.png
+convert ../icon-1024.png -resize 144x144 icon-144.png
+convert ../icon-1024.png -resize 152x152 icon-152.png
+convert ../icon-1024.png -resize 192x192 icon-192.png
+convert ../icon-1024.png -resize 384x384 icon-384.png
+convert ../icon-1024.png -resize 512x512 icon-512.png
+```
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TASARIM ÖNERİLERİ
+───────────────────────────────────────────────────────────────────────────────
+
+✅ Basit ve Temiz:
+   - Karmaşık detaylardan kaçın
+   - Küçük boyutlarda da okunabilir olmalı
+
+✅ Renk Paleti:
+   - Ana: #1976d2 (Mavi)
+   - İkincil: #4caf50 (Yeşil)
+   - Accent: #ff9800 (Turuncu)
+
+✅ Semboller:
+   - Ladder diyagramı (─┤├─)
+   - "PLC" harfleri
+   - Elektrik sembolü (⚡)
+   - Gear/settings icon (⚙️)
+
+✅ Arka Plan:
+   - Solid renk (daha profesyonel)
+   - VEYA şeffaf (daha modern)
+
+❌ Kaçının:
+   - Çok detaylı grafikler
+   - İnce çizgiler (küçülünce kaybolur)
+   - Karmaşık gradient'ler
+   - Çok fazla metin
+
+═══════════════════════════════════════════════════════════════════════════════
+
+HIZLI BAŞLANGIÇ ŞABLONU
+───────────────────────────────────────────────────────────────────────────────
+
+Canva'da şu tasarımı kullan:
+
+1. 1024x1024 canvas
+2. Arka plan: Gradient (#1976d2 → #0d47a1)
+3. Ortalanmış beyaz "PLC" yazısı (font size: 400)
+4. Alt kısımda ufak ladder sembolü: ─┤├─
+5. Download PNG
+6. Online generator ile tüm boyutları oluştur
+
+═══════════════════════════════════════════════════════════════════════════════
+
+KONTROL LİSTESİ
+───────────────────────────────────────────────────────────────────────────────
+
+Dosyaları icons/ klasörüne ekledikten sonra:
+
+□ icon-72.png mevcut
+□ icon-96.png mevcut
+□ icon-128.png mevcut
+□ icon-144.png mevcut
+□ icon-152.png mevcut
+□ icon-192.png mevcut ★ Kritik
+□ icon-384.png mevcut
+□ icon-512.png mevcut ★ Kritik
+
+Hepsi hazırsa GitHub'a yüklenmeye hazır! 🚀
+
+═══════════════════════════════════════════════════════════════════════════════
